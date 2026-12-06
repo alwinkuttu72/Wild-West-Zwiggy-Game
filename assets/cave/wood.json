@@ -1,0 +1,100 @@
+{
+ "tile": 64,
+ "frames": {
+  "plank_l": {
+   "index": 0,
+   "solid": null
+  },
+  "plank_m": {
+   "index": 1,
+   "solid": null
+  },
+  "plank_r": {
+   "index": 2,
+   "solid": null
+  },
+  "post": {
+   "index": 3,
+   "solid": {
+    "top": 0,
+    "bottom": 56,
+    "left": 27,
+    "right": 27
+   }
+  },
+  "beam": {
+   "index": 4,
+   "solid": null
+  },
+  "beam_t": {
+   "index": 5,
+   "solid": {
+    "top": 25,
+    "bottom": 26,
+    "left": 26,
+    "right": 26
+   }
+  },
+  "ladder_top": {
+   "index": 6,
+   "solid": {
+    "top": 28,
+    "bottom": 28,
+    "left": 18,
+    "right": 18
+   }
+  },
+  "ladder_mid": {
+   "index": 7,
+   "solid": null
+  },
+  "ladder_bot": {
+   "index": 8,
+   "solid": {
+    "top": 58,
+    "bottom": 4,
+    "left": 18,
+    "right": 18
+   }
+  },
+  "rail": {
+   "index": 9,
+   "solid": null
+  },
+  "rail_end": {
+   "index": 10,
+   "solid": null
+  },
+  "rope_bridge": {
+   "index": 11,
+   "solid": null
+  },
+  "stairs_r": {
+   "index": 12,
+   "solid": {
+    "top": 33,
+    "bottom": 19,
+    "left": 27,
+    "right": 4
+   }
+  },
+  "stairs_l": {
+   "index": 13,
+   "solid": {
+    "top": 33,
+    "bottom": 19,
+    "left": 4,
+    "right": 27
+   }
+  },
+  "chain": {
+   "index": 14,
+   "solid": null
+  },
+  "fence": {
+   "index": 15,
+   "solid": null
+  }
+ },
+ "plankDeck": 33
+}

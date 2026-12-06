@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+# old art kept locally only
+backup/
+# downloaded voice clip (not ours to share)
+tools/voice/

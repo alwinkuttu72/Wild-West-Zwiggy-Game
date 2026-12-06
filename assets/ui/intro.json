@@ -1,0 +1,11 @@
+{
+  "_": "TETRA GAMES arcade intro timeline, in seconds after the first key / click. Read by src/scenes/IntroScene.js (the picture) and tools/make_audio.py (the sound), so they stay in sync. Re-run: python3 tools/make_audio.py assets/audio intro",
+  "power_on": 0.0,
+  "letters": [0.45, 0.63, 0.81, 0.99, 1.17],
+  "letter_dur": 0.42,
+  "frame": [1.72, 2.12],
+  "games": [2.18, 2.28, 2.38, 2.48, 2.58],
+  "hit": 2.85,
+  "power_off": 4.85,
+  "end": 5.4
+}
